@@ -1,32 +1,11 @@
 {
-  "seq": 91000002,
-  "generated_at": "2026-11-28T17:59:06.300Z",
-  "expires_at": "2026-12-06T17:59:06.300Z",
+  "seq": 92000002,
+  "generated_at": "2026-11-29T18:33:32.521Z",
+  "expires_at": "2026-12-07T18:33:32.521Z",
   "schema_version": 1,
-  "base_seq": 91000002,
-  "base_sha256": "562e34abc7c0ccff429e6ffbaa2932cd3b4e6b5188d9237a8206272b2c547b86",
+  "base_seq": 92000002,
+  "base_sha256": "30fce4036aa4995df1f5922ed8406187f45932f1544c91d4d6aeba1883097551",
   "notices": [
-    {
-      "id": "MARADMIN-539-26",
-      "title": "ADMINISTRATIVE UPDATE TO MARADMIN 189/26 POLICY ON SERVICE EXTENSIONS DURING INVOLUNTARY SEPARATION PROCESSING",
-      "body_sha256": "1a3a75ecb7178b8f19a3645aedd482cc019da9aa70e4c4df3e4da763ebf4123a",
-      "judgment": {
-        "v": 1,
-        "kind": "policy",
-        "summary": "Extensions of service can no longer delay involuntary administrative separation, so Marines reaching EAS first separate on schedule.",
-        "audience": "Marines in involuntary administrative separation processing",
-        "fit": {
-          "eas": "depends",
-          "resign": "no",
-          "retire": "no",
-          "deciding": "no"
-        },
-        "depends_on": "If being processed for involuntary administrative separation and EAS arrives first",
-        "action": "Expect separation on the scheduled EAS because extension requests are no longer accepted during processing.",
-        "evidence": "Marines currently being processed for involuntary administrative separation under reference (a) who reach their Expiration of Active Service (EAS) prior to the completion of separation proceedings will be separated on their scheduled EAS.",
-        "judged": "2026-11-16"
-      }
-    },
     {
       "id": "MARADMIN-552-26",
       "title": "FISCAL YEAR 27 VOLUNTARY ENLISTED EARLY RELEASE PROGRAM",

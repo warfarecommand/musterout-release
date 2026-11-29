@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-28T17:59:06.300Z",
-  "expires_at": "2026-12-06T17:59:06.300Z",
-  "seq": 91000002,
+  "generated_at": "2026-11-29T18:33:32.521Z",
+  "expires_at": "2026-12-07T18:33:32.521Z",
+  "seq": 92000002,
   "capture_replay": false,
   "classification_mode": "claude-sonnet-5-5",
   "sources": [
@@ -11,40 +11,17 @@
       "coverage": "MARADMIN messages in the official marines.mil RSS, at most 100 combined Marine messages; posted in the stated window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
-      "checked_count": 36,
+      "checked_count": 33,
       "unclassified_count": 1,
       "truncated": false,
       "body_available": false,
       "notices": [
-        {
-          "number": "539/26",
-          "title": "ADMINISTRATIVE UPDATE TO MARADMIN 189/26 POLICY ON SERVICE EXTENSIONS DURING INVOLUNTARY SEPARATION PROCESSING",
-          "url": "https://www.marines.mil/News/Messages/Messages-Display/Article/4636349/administrative-update-to-maradmin-18926-policy-on-service-extensions-during-inv/",
-          "posted": "2026-10-30",
-          "description": "R 282011Z OCT 26MARADMIN 539/26MSGID/GENADMIN/CMC WASHINGTON DC MRA MP//SUBJ/ADMINISTRATIVE UPDATE",
-          "series": "MARADMIN",
-          "relevant": true,
-          "lines": [
-            "separation"
-          ],
-          "paths": [
-            "eas"
-          ],
-          "action": "informational",
-          "summary": "Service extensions are no longer allowed for Marines in involuntary administrative separation processing. A Marine who reaches EAS before proceedings finish will separate on the scheduled EAS.",
-          "deadline": null,
-          "confidence": "high",
-          "evidence": "Marines currently being processed for involuntary administrative separation under reference (a) who reach their Expiration of Active Service (EAS) prior to the completion of separation proceedings will be separated on their scheduled EAS.",
-          "body_available": true,
-          "id": "MARADMIN-539-26",
-          "card_detail": null
-        },
         {
           "number": "552/26",
           "title": "FISCAL YEAR 27 VOLUNTARY ENLISTED EARLY RELEASE PROGRAM",
@@ -75,11 +52,11 @@
       "coverage": "ALMAR messages in the official marines.mil RSS, at most 100 combined Marine messages; posted in the stated window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
       "checked_count": 4,
       "unclassified_count": 0,
@@ -92,13 +69,13 @@
       "coverage": "Official ALNAV listings; title and full text when retrievable for every message in the window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
-      "checked_count": 6,
+      "checked_count": 5,
       "unclassified_count": 0,
       "truncated": false,
       "body_available": false,
@@ -109,7 +86,7 @@
       "coverage": "6 orders: metadata checked Mondays; PDF hashes checked on detail changes; NAVMC 763 unresolved; last checked 2026-11-15",
       "status": "failed",
       "reason": "Order collection failed: 6 orders failed verification (MCO 1050.3J, MCO 1300.8, and 4 more)",
-      "last_attempt": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
       "last_success": "2026-11-15T16:50:13.600Z",
       "window": {
         "from": "2026-10-24",
@@ -133,11 +110,11 @@
       "coverage": "eCFR versioner section metadata for Title 38 Parts 3 and 4; daily version comparison since first baseline; current section snapshots only where public reads succeed; full-text API excluded by robots; 2 section bodies unavailable, CFR scope only",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
       "checked_count": 421,
       "unclassified_count": 0,
@@ -150,11 +127,11 @@
       "coverage": "Federal Register public API; VA proposed and final rules by publication date; structured comment and effective dates; abstracts only, not full rule text; at most 500 results",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
       "checked_count": 4,
       "unclassified_count": 0,
@@ -167,11 +144,11 @@
       "coverage": "Official VA news-release RSS candidates for PACT, presumptive and benefit/program changes; one notice per URL and publication; bounded RSS history; substantive PACT and BDD page diffs since the prior text snapshot; no inferred publication or effective dates",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-11-28T17:58:38.092Z",
-      "last_success": "2026-11-28T17:58:38.092Z",
+      "last_attempt": "2026-11-29T18:33:05.472Z",
+      "last_success": "2026-11-29T18:33:05.472Z",
       "window": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       },
       "checked_count": 9,
       "unclassified_count": 0,
@@ -186,6 +163,6 @@
       "reason": "VA blocks automated reads"
     }
   ],
-  "legacy_seq": 91000001,
-  "legacy_sha256": "8599db5959e38b60e2817602b6664a945e797532c18372a168a2440aaf78b19e"
+  "legacy_seq": 92000001,
+  "legacy_sha256": "2fe6e7062ed28fccb53e6d1fe5edacb4f9bbc873a46fdcc93f79343b08bd30c6"
 }
