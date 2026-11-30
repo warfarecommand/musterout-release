@@ -1,10 +1,10 @@
 {
-  "seq": 92000002,
-  "generated_at": "2026-11-29T18:33:32.521Z",
-  "expires_at": "2026-12-07T18:33:32.521Z",
+  "seq": 93000002,
+  "generated_at": "2026-11-30T23:10:22.658Z",
+  "expires_at": "2026-12-08T23:10:22.658Z",
   "schema_version": 1,
-  "base_seq": 92000002,
-  "base_sha256": "30fce4036aa4995df1f5922ed8406187f45932f1544c91d4d6aeba1883097551",
+  "base_seq": 93000002,
+  "base_sha256": "997934fd283b433c61ca660e06a748f025318a4ce481ef6bc36be2e42318bb17",
   "notices": [
     {
       "id": "MARADMIN-552-26",
