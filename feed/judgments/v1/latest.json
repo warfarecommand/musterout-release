@@ -1,10 +1,10 @@
 {
-  "seq": 95000002,
-  "generated_at": "2026-12-03T12:20:47.444Z",
-  "expires_at": "2026-12-11T12:20:47.444Z",
+  "seq": 97000002,
+  "generated_at": "2026-12-05T04:46:07.025Z",
+  "expires_at": "2026-12-13T04:46:07.025Z",
   "schema_version": 1,
-  "base_seq": 95000002,
-  "base_sha256": "7e08d188e56dbd916385f14e3f9f70e46684d86846cdcc41b889518bdb6856e7",
+  "base_seq": 97000002,
+  "base_sha256": "83d66c64c45c9fefeb3210ba6bd568e92a6e008f7f1da2bafdaa8a57bcdcaa02",
   "notices": [
     {
       "id": "MARADMIN-552-26",
@@ -25,6 +25,27 @@
         "action": "Submit a VEERP package with checklist and EAS calculator through the chain of command to the first GCMCA.",
         "evidence": "This message applies only to Active Component FTAP enlisted Marines with an EAS date between 1 January 2027 and 30 September 2027.",
         "judged": "2026-11-16"
+      }
+    },
+    {
+      "id": "MARADMIN-585-26",
+      "title": "FISCAL YEAR 2028 ENLISTED RETENTION CAMPAIGN",
+      "body_sha256": "424b3dfa13ab7a200f016038e2b2d8a6df38006f978d1c517f0d0303a316a0d1",
+      "judgment": {
+        "v": 1,
+        "kind": "policy",
+        "summary": "Reenlistment submissions open in January 2027, and a direct affiliation program lets qualified active Marines join the Reserve at EAS.",
+        "audience": "Enlisted active component Marines near EAS",
+        "fit": {
+          "eas": "depends",
+          "resign": "no",
+          "retire": "no",
+          "deciding": "depends"
+        },
+        "depends_on": "Only if seeking direct affiliation with the Reserve Component at EAS",
+        "action": "Contact the unit career counselor about direct affiliation",
+        "evidence": "Enlisted Marines requesting direct affiliation may submit a DAP application NET 180 days prior to EAS and NLT 30 calendar days from EAS.",
+        "judged": "2026-12-05"
       }
     }
   ]

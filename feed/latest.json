@@ -1,15 +1,38 @@
 {
   "checked_from": "2026-11-30",
-  "checked_to": "2026-12-03",
-  "generated_at": "2026-12-03T12:20:47.444Z",
+  "checked_to": "2026-12-05",
+  "generated_at": "2026-12-05T04:46:07.025Z",
   "source": "MARADMIN",
   "coverage": "MARADMIN messages posted on marines.mil between checked_from and checked_to",
   "schema_version": 1,
-  "checked_count": 10,
-  "unclassified_count": 2,
+  "checked_count": 20,
+  "unclassified_count": 5,
   "classification_mode": "claude-sonnet-5-5",
   "capture_replay": false,
   "collection_source": "maradmin-rss",
   "truncated": false,
-  "notices": []
+  "notices": [
+    {
+      "number": "585/26",
+      "title": "FISCAL YEAR 2028 ENLISTED RETENTION CAMPAIGN",
+      "url": "https://www.marines.mil/News/Messages/Messages-Display/Article/4663158/fiscal-year-2028-enlisted-retention-campaign/",
+      "posted": "2026-12-03",
+      "description": "R 022015Z DEC 26MARADMIN 585/26MSGID/GENADMIN/CMC WASHINGTON DC MRA MM//SUBJ/FISCAL YEAR 2028",
+      "relevant": true,
+      "lines": [
+        "separation",
+        "reserve"
+      ],
+      "paths": [
+        "eas"
+      ],
+      "action": "informational",
+      "summary": "This message opens the fiscal year 2028 reenlistment campaign and describes a direct affiliation program. A qualified active component Marine near EAS can use it to join the Reserve with no break in service.",
+      "deadline": null,
+      "confidence": "medium",
+      "evidence": "Enlisted Marines requesting direct affiliation may submit a DAP application NET 180 days prior to EAS and NLT 30 calendar days from EAS.",
+      "body_available": true,
+      "card_detail": null
+    }
+  ]
 }
