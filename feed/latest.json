@@ -1,7 +1,7 @@
 {
   "checked_from": "2026-11-30",
   "checked_to": "2026-12-05",
-  "generated_at": "2026-12-05T04:46:07.025Z",
+  "generated_at": "2026-12-05T18:40:04.943Z",
   "source": "MARADMIN",
   "coverage": "MARADMIN messages posted on marines.mil between checked_from and checked_to",
   "schema_version": 1,
