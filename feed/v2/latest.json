@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T18:40:04.943Z",
-  "expires_at": "2026-12-13T18:40:04.943Z",
-  "seq": 98000001,
+  "generated_at": "2026-12-05T20:44:50.648Z",
+  "expires_at": "2026-12-13T20:44:50.648Z",
+  "seq": 99000001,
   "capture_replay": false,
   "classification_mode": "claude-sonnet-5-5",
   "sources": [
@@ -11,8 +11,8 @@
       "coverage": "MARADMIN messages in the official marines.mil RSS, at most 100 combined Marine messages; posted in the stated window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-12-05T18:39:31.637Z",
-      "last_success": "2026-12-05T18:39:31.637Z",
+      "last_attempt": "2026-12-05T20:44:31.948Z",
+      "last_success": "2026-12-05T20:44:31.948Z",
       "window": {
         "from": "2026-11-06",
         "to": "2026-12-05"
@@ -76,8 +76,8 @@
       "coverage": "ALMAR messages in the official marines.mil RSS, at most 100 combined Marine messages; posted in the stated window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-12-05T18:39:31.637Z",
-      "last_success": "2026-12-05T18:39:31.637Z",
+      "last_attempt": "2026-12-05T20:44:31.948Z",
+      "last_success": "2026-12-05T20:44:31.948Z",
       "window": {
         "from": "2026-11-06",
         "to": "2026-12-05"
@@ -93,8 +93,8 @@
       "coverage": "Official ALNAV listings; title and full text when retrievable for every message in the window",
       "status": "ok",
       "reason": null,
-      "last_attempt": "2026-12-05T18:39:31.637Z",
-      "last_success": "2026-12-05T18:39:31.637Z",
+      "last_attempt": "2026-12-05T20:44:31.948Z",
+      "last_success": "2026-12-05T20:44:31.948Z",
       "window": {
         "from": "2026-11-06",
         "to": "2026-12-05"
@@ -110,7 +110,7 @@
       "coverage": "Order verification incomplete; retained oldest page check 2026-11-15; oldest PDF byte check 2026-10-12 (6 PDFs); NAVMC 763 unresolved",
       "status": "failed",
       "reason": "Order collection failed: 6 orders failed verification (MCO 1050.3J, MCO 1300.8, and 4 more)",
-      "last_attempt": "2026-12-05T18:39:31.637Z",
+      "last_attempt": "2026-12-05T20:44:31.948Z",
       "last_success": "2026-11-15T16:50:13.600Z",
       "window": {
         "from": "2026-10-24",
